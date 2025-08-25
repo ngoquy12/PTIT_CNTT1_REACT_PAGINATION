@@ -1,0 +1,6 @@
+Các thông tin phân trang
++ Tổng số bản ghi
++ Trang hiện tại
++ Số bản ghi / trang
++ Điểm bắt đầu
++ Điểm kết thúc
